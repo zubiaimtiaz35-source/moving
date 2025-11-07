@@ -1,0 +1,38 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: black;
+        }
+     .ball {
+background:linear-gradient(white,orange,red);
+border-radius: 50%;
+width: 100px;
+height: 100px;
+filter: blur(10px);
+transition: all 0.3s;
+position: absolute;
+
+        }
+    </style>
+</head>
+<body>
+    <div class="ball">
+
+    </div>
+    <script>
+        let ball=document.querySelector('.ball')
+
+
+        window.addEventListener('mousemove',(e)=>{
+            const  { clientX , clientY }= e;
+            ball.style.transform=`translate(${clientX}px,${clientY}px)`;
+
+        });
+    </script>
+</body>
+</html>
